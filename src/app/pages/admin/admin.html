@@ -1,0 +1,88 @@
+<div id="admin" class="page-section container my-5">
+  <div class="row">
+    <!-- Add/Edit Form -->
+    <div class="col-md-4">
+      <div class="card shadow mb-4">
+        <div class="card-header bg-primary text-white">
+          <h5 id="form-title" class="mb-0">Add New Product</h5>
+        </div>
+        <div class="card-body">
+          <form id="product-form">
+            <input type="hidden" id="prod-id" />
+            <div class="mb-3">
+              <label class="form-label">Product Name</label>
+              <input type="text" id="prod-name" class="form-control" required />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Category</label>
+              <select id="prod-category" class="form-select" required>
+                <option value="Electronics">Electronics</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Home & Garden">Home & Garden</option>
+                <option value="Beauty">Beauty</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Price ($)</label>
+              <input type="number" id="prod-price" class="form-control" required />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Short Details</label>
+              <textarea id="prod-desc" class="form-control" rows="3" required></textarea>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Image URL</label>
+              <input
+                type="url"
+                id="prod-img"
+                class="form-control"
+                placeholder="https://..."
+                required
+              />
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-success" id="save-btn">Save Product</button>
+              <button type="button" class="btn btn-secondary">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Table -->
+    <div class="col-md-8">
+      <div class="card shadow">
+        <div class="card-header bg-dark text-white">
+          <h5 class="mb-0">Product Inventory</h5>
+        </div>
+        <div class="card-body p-0">
+          <div class="table-responsive">
+            <table class="table table-hover mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th>Image</th>
+                  <th>Name</th>
+                  <th>Category</th>
+                  <th>Price</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-table-body">
+                 <tr>
+                        <td><img src="" width="50" height="50" class="rounded-circle" style="object-fit: cover;"></td>
+                        <td>Product na,e</td>
+                        <td><span class="badge bg-info text-dark">category</span></td>
+                        <td>111</td>
+                        <td>
+                            <button class="btn btn-sm btn-warning"><i class="bi bi-pencil"></i></button>
+                            <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button>
+                        </td>
+                    </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

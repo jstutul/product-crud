@@ -1,0 +1,30 @@
+<div class="page-section active-section">
+  <!-- Banner -->
+  <div class="hero-section text-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Welcome to ProdERP</h1>
+      <p class="lead">Manage your inventory and showcase your products with ease.</p>
+      <a href="#" class="btn btn-primary btn-lg" onclick="showPage('admin')">Start Managing</a>
+    </div>
+  </div>
+
+  <!-- Product Display -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Our Products</h2>
+    <div id="product-display-area">
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 product-card shadow-sm">
+          <img src="" class="card-img-top" alt="${p.name}" />
+          <div class="card-body">
+            <h5 class="card-title">name</h5>
+            <p class="card-text text-muted small">p.desc.substring(0, 60)...</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold text-primary">p.price</span>
+              <span class="badge bg-secondary">p.category</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
